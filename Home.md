@@ -92,6 +92,6 @@ A: Open a [GitHub Issue](https://github.com/Orang-Studio/InstaDownload/issues).
 
 > **Disclaimer:** InstaDownload is for educational and personal use. Respect Instagram's [Terms of Service](https://help.instagram.com/581066165581870) and only download content you have the rights to.
 
-This project was made by vakarux and put on OrangStudio repo.
+This project was made by vakarux and put on OrangStudio repos.
 
 **Welcome to InstaDownload!**
