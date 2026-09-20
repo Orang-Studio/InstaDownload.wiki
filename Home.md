@@ -71,16 +71,12 @@ A: Open a [GitHub Issue](https://github.com/Orang-Studio/InstaDownload/issues).
 ## Important Links
 - **Project**: https://github.com/Orang-Studio/InstaDownload
 - **Bug Reports**: https://github.com/Orang-Studio/InstaDownload/issues
-- **License**: MIT
-
 
 ## Version Information
 - **Min Android**: 7.0 (API 24, Nougat)
 - **Target Android**: 15 (API 35)
 - **Language**: Kotlin
 - **UI**: Jetpack Compose + Material 3
-- **License**: MIT
-
 
 ## Support
 
