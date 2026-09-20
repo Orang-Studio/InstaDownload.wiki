@@ -110,10 +110,6 @@ No cable? Transfer the APK to your phone (e.g. via [move.oranges.lt](https://mov
 - Uploads `app-release.apk` as a build artifact (kept 30 days).
 - On a tag matching `v*` it creates a GitHub Release with the signed APK attached and auto-generated notes.
 
-## Google Play Problems
-
-Initially, we wanted to release our app to a bigger pool of audience, but Google requires  verification such as a face scan or passport + $25 publishing fee. So, we decided to not do it and chose a more developer/user friendly alternative called fdroid. Also I hate google's device attestation.
-
 ## Contributing
 
 1. Fork the repo and create a branch for your change.

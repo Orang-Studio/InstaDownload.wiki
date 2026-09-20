@@ -93,13 +93,3 @@ saveToDownloads() in MainActivity.kt handles the storage differences across Andr
 Filenames are timestamped (instagram_video_<ts>.mp4 / instagram_image_<ts>.jpg), with the index added so multiple files in one post don't collide.
 
 The actual transfer is InstagramDownloader.downloadToStream(), which GETs the media URL and copies the response into the provided OutputStream.
-
-
-
-## Extending the App
-
-Add a new extraction strategy. Write a `tryX(shortcode): List<MediaResult>` method in `InstagramDownloader` and slot it into the try/fallback chain in `getMediaItems()`. Keep the pattern of throwing a descriptive `Exception` on failure so the combined error stays useful.
-
-Support a new link type. Update both the validation regex in `MainActivity.isValidInstagramUrl()` and `SHORTCODE_REGEX` in `InstagramDownloader` so validation and extraction stay in sync.
-
-Fix broken extraction. When Instagram changes its format, the regexes/JSON paths in `tryEmbedPage()` / `tryGraphQL()` are what need updating. The `doc_id` in `tryGraphQL()` can also go stale and may need refreshing.
